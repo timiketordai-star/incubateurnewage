@@ -1,0 +1,253 @@
+/* -- Styles de base et Réinitialisation -- */
+body {
+    font-family: sans-serif; /* À remplacer par ta typo ! */
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #0056b3; /* Exemple de couleur pour les titres */
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* -- Utilitaires & Mise en page -- */
+
+.section-padded {
+    padding: 60px 5%;
+    max-width: 1200px; /* Limiter la largeur du contenu */
+    margin: 0 auto;
+}
+
+.bg-light {
+    background-color: #f8f8f8; /* Couleur de fond légère pour alterner */
+}
+
+/* Flexbox pour les colonnes */
+.two-columns, .three-columns {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.two-columns > *, .three-columns > * {
+    flex: 1; /* Les blocs prennent la même largeur */
+}
+
+.cta-center {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* -- Styles des Boutons -- */
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s;
+    margin: 5px;
+}
+
+.btn-primary {
+    background-color: #007bff; /* Bleu principal */
+    color: white;
+    border: 2px solid #007bff;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #007bff;
+    border: 2px solid #007bff;
+}
+
+.btn-large {
+    padding: 15px 30px;
+    font-size: 1.1em;
+}
+
+.text-link {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+/* -- 1.1. Header -- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #0056b3;
+}
+
+.main-menu ul {
+    display: flex;
+}
+
+.main-menu li {
+    margin-right: 20px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* -- 1.2. Hero -- */
+.hero-section {
+    background-color: #e6f0ff; /* Arrière-plan pour le Hero */
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+.hero-context {
+    font-style: italic;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.hero-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* -- 1.6. Testimonials -- */
+.testimonial-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.testimonial-card .quote {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.testimonial-card .author {
+    font-weight: bold;
+    font-size: 0.9em;
+    text-align: right;
+    color: #555;
+}
+
+/* -- 1.10. Newsletter Form -- */
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.newsletter-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 250px;
+}
+
+/* -- 1.11. Footer -- */
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 40px 5%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Pour la réactivité */
+    gap: 30px;
+}
+
+.footer-logo {
+    flex-basis: 100%; /* Prend toute la ligne pour la phrase courte */
+    margin-bottom: 20px;
+}
+
+.footer-menus {
+    display: flex;
+    gap: 40px;
+}
+
+.footer h4 {
+    color: #ddd;
+    margin-top: 0;
+}
+
+.footer a {
+    color: #aaa;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+/* Media Query de base pour la réactivité sur mobile (facultatif mais recommandé) */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 10px 0;
+    }
+
+    .header-buttons {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .two-columns, .three-columns {
+        flex-direction: column;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .footer-menus {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
